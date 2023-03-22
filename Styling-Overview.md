@@ -79,7 +79,7 @@ I created a number of new components created to group together reused styling co
 
 The header section of any of the panels with the Expand/Collapse options. Contains the `Disclosure.Button` element to open and close the Disclosure (see [HeadlessUI](#HeadlessUI)).
 
-#### Args
+**Args**
 
 * `titleText`: The title of the panel. Ex: "Filters"
 
@@ -87,7 +87,7 @@ The header section of any of the panels with the Expand/Collapse options. Contai
 
 Error section that appears when a query fails to produce a results table. Usually appears in the return of `renderQueryErrorPanel()` functions in `QueryResultsPanel.js` files.
 
-#### Args
+**Args**
 
 * `errorMsg`: The error to be printed. Ex: "Unexpected exception invoking datastore query API"
 
@@ -95,7 +95,7 @@ Error section that appears when a query fails to produce a results table. Usuall
 
 Used to display information in the details panels of AnnotationPage, PvPage, and SnapshotPage. 
 
-#### Args
+**Args**
 
 * `index`: Effectively the key of the key value pair. But because a key property already exists for html elements, I had to name it something different. Ex: "Trigger Timestamp"
 * `value`: The value associated with said key. Ex: "2022-11-09T23:14:21.410Z"
@@ -108,7 +108,7 @@ Appears in `src/pages/Layout.js`. Appears alongside the `<Outlet />` component f
 
 A link to a page. All instances appear in `src/components/Menu.js`.
 
-#### Args
+**Args**
 
 * `data`: A list of the args. Passed this way so that we can pass an icon component to the link.
   * `data.name`: Name of the link. Ex: "Explore Snapshots"
@@ -123,7 +123,7 @@ A link to a page, used when the page is resized to a smaller size. The same as t
 
 Used to select the size (number of items) of a table page. Used on any page that has an [AG Grid](#ag-grid), like `src/pages/SnapshotPage/SnapshotDataTable.js`.
 
-#### Args
+**Args**
 
 * `options`: List of options for the page size. Ex: [10, 50, 100, 500].
 * `gridRef`: The AG Grid ref, defined with useRef() (see a page like `SnapshotDataTable.js` to get a better idea of this)
@@ -133,7 +133,7 @@ Used to select the size (number of items) of a table page. Used on any page that
 
 The title of a page. Appears in most general pages (see [Page Structure](#page-structure)).
 
-#### Args
+**Args**
 
 * `pageName`: The name of the page. Ex: "Snapshot List Page"
 
@@ -141,7 +141,7 @@ The title of a page. Appears in most general pages (see [Page Structure](#page-s
 
 Used to print a timestamp as is or split into 2 lines. I believe this is no longer used anywhere since `TimestampCellRenderer` was added (see [Cell Renderers](#cell-renderers)).
 
-#### Args
+**Args**
 
 * `splitLines`: A boolean denoting whether or not the timestamp should be split into 2 lines, one for the date and one for the time. Ex: true
 * `timestamp`: The timestamp string itself. Ex: "2022-11-09T23:14:21.410Z"
