@@ -170,13 +170,13 @@ modern-normalize documentation: https://github.com/sindresorhus/modern-normalize
 
 ### The @apply Rule
 
-I use the @apply rule in `index.css` to link multiple Tailwind, and occasionally DaisyUI, classes into a single class.
+I use the @apply rule in `index.css` to link multiple Tailwind, and occasionally DaisyUI, classes into a single class. This:
 
 ```
 <div id="[pageName]-content" className="flex flex-col mx-8">
 ```
 
-becomes
+becomes this:
 
 ```
 <div id="[pageName]-content" className="page-content">
