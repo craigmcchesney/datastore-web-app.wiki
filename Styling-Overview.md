@@ -1,5 +1,3 @@
-# Styling Overhaul Overview
-
 An overview of changes made to the Datastore Web App surrounding the styling overhaul.
 
 ## General Page Structure
