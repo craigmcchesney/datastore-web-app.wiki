@@ -137,7 +137,7 @@ The title of a page. Appears in most general pages (see [Page Structure](#page-s
 
 ### Timestamp
 
-Used to print a timestamp as is or split into 2 lines. I believe this is no longer used anywhere since `TimestampCellRenderer` was added (see [Cell Renderers](#cell-renderers)).
+Used to print a timestamp as is or split into 2 lines. I believe this is no longer used anywhere since `TimestampCellRenderer` was added (see [Cell Renderers](#cell-renderers)). I left it in there since it could still be useful, but feel free to remove it.
 
 **Args**
 
