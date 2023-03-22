@@ -2,32 +2,6 @@
 
 An overview of changes made to the Datastore Web App surrounding the styling overhaul.
 
-#### Navigation
-
-* [General Page Structure](#general-page-structure)
-* [Page-Specific Content](#page-specific-content)
-  * [List Pages](#list-pages)
-  * [Details Pages](#details-pages)
-* [New Components](#new-components)
-  * [DisclosureHead](#disclosurehead)
-  * [ErrorMessage](#errormessage)
-  * [KeyValuePair](#keyvaluepair)
-  * [Menu](#menu)
-  * [PageLink](#pagelink)
-  * [PageLinkSmall](#pagelinksmall)
-  * [PageSizeSelector](#pagesizeselector)
-  * [PageTitle](#pagetitle)
-  * [Timestamp](#timestamp)
-* [AG Grid](#ag-grid)
-  * [Cell Renderers](#cell-renderers)
-* [Tailwind](#tailwind)
-  * [modern-normalize](#modern-normalize)
-  * [The @apply Rule](#the-apply-rule)
-  * [Cheatsheet](#cheatsheet)
-* [DaisyUI](#daisyui)
-* [HeadlessUI](#headlessui)
-* [Heroicons](#heroicons)
-
 ## General Page Structure
 
 I tried to make each page follow the same structure and re-use classes and components where possible. The general page structure looks like this (extra whitespace added for readability):
